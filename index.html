@@ -905,5 +905,12 @@ document.getElementById("langBn").addEventListener("click", function(){ applyLan
 document.getElementById("langEn").addEventListener("click", function(){ applyLang("en"); });
 
 </script>
+<script>/* menu auto-close on select */
+document.querySelectorAll('nav a, .nav-links a, .mobile-nav a').forEach(function(a){
+a.addEventListener('click',function(){
+document.querySelectorAll('nav.open,.nav-links.open,.mobile-nav.open').forEach(function(n){n.classList.remove('open');});
+document.querySelectorAll('[aria-expanded="true"]').forEach(function(b){b.setAttribute('aria-expanded','false');});
+});});
+</script>
 </body>
 </html>
